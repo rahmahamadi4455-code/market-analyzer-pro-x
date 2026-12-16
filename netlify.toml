@@ -6,11 +6,6 @@
   directory = "netlify/functions"
   node_bundler = "esbuild"
 
-[[redirects]]
-  from = "/api/*"
-  to = "/.netlify/functions/api/:splat"
-  status = 200
-  force = true
 [build.environment]
   NODE_VERSION = "24"
   NPM_FLAGS = "--include=dev"

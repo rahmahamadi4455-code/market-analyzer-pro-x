@@ -101,3 +101,5 @@ app.post('/api/auth/logout',(req,res)=>{
 app.use('/api',(_req,res)=>res.status(404).json({error:'Endpoint not found'}));
 
 app.listen(process.env.PORT);
+
+export const config={path:'/api/*'};
